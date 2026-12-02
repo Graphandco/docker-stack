@@ -79,6 +79,7 @@ docker compose build admin-api && docker compose up -d admin-api
 | SeaweedFS : sous-titre neutre | panel | session courante |
 | Connexions WP multisite (API réseau + carte accueil + dashboard) | api + panel | session courante |
 | Sessions actives réseau WordPress | api | session courante |
+| Refonte UI Watermelon (registry `@watermelon`, dark-only, verts sémantiques harmonisés) | panel | session courante |
 
 ## Agents sources de ce journal initial
 
