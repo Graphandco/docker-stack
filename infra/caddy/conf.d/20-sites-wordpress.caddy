@@ -7,18 +7,23 @@ holamate.fr {
 }
 sites.graphandco.net {
 	import wp_multisite
+   import noindex_headless
 }
 admin.rletudes.fr {
 	import wp_multisite
+   import noindex_headless
 }
 admin.elsass-compta.fr {
 	import wp_multisite
+   import noindex_headless
 }
 admin.infirmiere68000.fr {
 	import wp_multisite
+   import noindex_headless
 }
 admin-o2dentaire.graphandco.com {
 	import wp_multisite
+   import noindex_headless
 }
 rdv.graphandco.net {
 	import wp_multisite

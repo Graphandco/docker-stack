@@ -69,6 +69,14 @@
 	}
 }
 
+# noindex_headless — backend WordPress qui ne sert que de source de contenu à un front headless.
+# Envoie X-Robots-Tag: noindex, nofollow sur tout SAUF les médias (/wp-content/uploads/*).
+# Ne jamais combiner avec un "Disallow: /" dans robots.txt : Google ne verrait plus le noindex.
+(noindex_headless) {
+	@not_uploads not path /wp-content/uploads/*
+	header @not_uploads X-Robots-Tag "noindex, nofollow"
+}
+
 # Sites statiques (file_server + cache)
 (static_site) {
 	import logging
