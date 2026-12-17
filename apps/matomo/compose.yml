@@ -1,6 +1,6 @@
 services:
   app:
-    image: matomo:latest
+    image: matomo:6
     container_name: matomo
     restart: unless-stopped
 
